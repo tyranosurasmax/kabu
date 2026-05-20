@@ -469,7 +469,7 @@ dependencies = [
  "keccak-asm",
  "paste",
  "proptest",
- "rand 0.9.2",
+ "rand 0.9.4",
  "ruint",
  "rustc-hash 2.1.1",
  "serde",
@@ -1853,7 +1853,7 @@ dependencies = [
  "num_enum",
  "paste",
  "portable-atomic",
- "rand 0.9.2",
+ "rand 0.9.4",
  "regress",
  "rustc-hash 2.1.1",
  "ryu-js",
@@ -2826,7 +2826,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8d162beedaa69905488a8da94f5ac3edb4dd4788b732fadb7bd120b2625c1976"
 dependencies = [
  "data-encoding",
- "syn 2.0.106",
+ "syn 1.0.109",
 ]
 
 [[package]]
@@ -4115,7 +4115,7 @@ dependencies = [
  "idna",
  "ipnet",
  "once_cell",
- "rand 0.9.2",
+ "rand 0.9.4",
  "ring",
  "serde",
  "thiserror 2.0.17",
@@ -4138,7 +4138,7 @@ dependencies = [
  "moka",
  "once_cell",
  "parking_lot",
- "rand 0.9.2",
+ "rand 0.9.4",
  "resolv-conf",
  "serde",
  "smallvec",
@@ -4917,7 +4917,7 @@ dependencies = [
  "jsonrpsee-types 0.26.0",
  "parking_lot",
  "pin-project",
- "rand 0.9.2",
+ "rand 0.9.4",
  "rustc-hash 2.1.1",
  "serde",
  "serde_json",
@@ -5149,7 +5149,7 @@ dependencies = [
  "kabu-core-components",
  "kabu-core-node",
  "num_cpus",
- "rand 0.9.2",
+ "rand 0.9.4",
  "rayon",
  "reth",
  "reth-ethereum-primitives",
@@ -5467,7 +5467,7 @@ dependencies = [
  "kabu-types-entities",
  "kabu-types-market",
  "lazy_static",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reth-ethereum-primitives",
  "reth-node-types",
  "revm",
@@ -5535,7 +5535,7 @@ dependencies = [
  "criterion 0.6.0",
  "dotenvy",
  "eyre",
- "rand 0.9.2",
+ "rand 0.9.4",
  "revm",
  "tokio",
  "tracing",
@@ -5891,7 +5891,7 @@ dependencies = [
  "kabu-types-blockchain",
  "kabu-types-market",
  "lazy_static",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reth-ethereum-primitives",
  "reth-node-types",
  "reth-primitives-traits",
@@ -5963,7 +5963,7 @@ dependencies = [
  "kabu-evm-utils",
  "kabu-types-market",
  "lazy_static",
- "rand 0.9.2",
+ "rand 0.9.4",
  "revm",
  "tracing",
 ]
@@ -5997,7 +5997,7 @@ dependencies = [
  "hex",
  "kabu-types-entities",
  "pbkdf2",
- "rand 0.9.2",
+ "rand 0.9.4",
  "sha2",
 ]
 
@@ -6368,7 +6368,7 @@ dependencies = [
  "hashbrown 0.15.5",
  "metrics",
  "quanta",
- "rand 0.9.2",
+ "rand 0.9.4",
  "rand_xoshiro",
  "sketches-ddsketch",
 ]
@@ -6949,7 +6949,7 @@ dependencies = [
  "futures-util",
  "opentelemetry",
  "percent-encoding",
- "rand 0.9.2",
+ "rand 0.9.4",
  "thiserror 2.0.17",
 ]
 
@@ -7269,7 +7269,7 @@ dependencies = [
  "hmac",
  "md-5",
  "memchr",
- "rand 0.9.2",
+ "rand 0.9.4",
  "sha2",
  "stringprep",
 ]
@@ -7425,7 +7425,7 @@ dependencies = [
  "bitflags 2.9.3",
  "lazy_static",
  "num-traits",
- "rand 0.9.2",
+ "rand 0.9.4",
  "rand_chacha 0.9.0",
  "rand_xorshift",
  "regex-syntax",
@@ -7527,7 +7527,7 @@ dependencies = [
  "bytes",
  "getrandom 0.3.3",
  "lru-slab",
- "rand 0.9.2",
+ "rand 0.9.4",
  "ring",
  "rustc-hash 2.1.1",
  "rustls 0.23.31",
@@ -7588,9 +7588,9 @@ dependencies = [
 
 [[package]]
 name = "rand"
-version = "0.9.2"
+version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6db2770f06117d490610c7488547d543617b21bfa07796d7a12f6f1bd53850d1"
+checksum = "44c5af06bb1b7d3216d91932aed5265164bf384dc89cd6ba05cf59a35f5f76ea"
 dependencies = [
  "rand_chacha 0.9.0",
  "rand_core 0.9.3",
@@ -7978,7 +7978,7 @@ dependencies = [
  "metrics",
  "parking_lot",
  "pin-project",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reth-chainspec",
  "reth-errors",
  "reth-ethereum-primitives",
@@ -8357,7 +8357,7 @@ dependencies = [
  "futures",
  "itertools 0.14.0",
  "metrics",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reth-chainspec",
  "reth-ethereum-forks",
  "reth-metrics",
@@ -9106,7 +9106,7 @@ dependencies = [
  "parking_lot",
  "pin-project",
  "rand 0.8.5",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reth-chainspec",
  "reth-consensus",
  "reth-discv4",
@@ -9341,7 +9341,7 @@ dependencies = [
  "eyre",
  "futures",
  "humantime",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reth-chainspec",
  "reth-cli-util",
  "reth-config",
@@ -10006,7 +10006,7 @@ dependencies = [
  "jsonrpsee-core",
  "jsonrpsee-types 0.26.0",
  "metrics",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reqwest 0.12.23",
  "reth-chain-state",
  "reth-chainspec",
@@ -10326,7 +10326,7 @@ dependencies = [
  "metrics",
  "parking_lot",
  "pin-project",
- "rand 0.9.2",
+ "rand 0.9.4",
  "reth-chain-state",
  "reth-chainspec",
  "reth-eth-wire-types",
@@ -10828,7 +10828,7 @@ dependencies = [
  "primitive-types",
  "proptest",
  "rand 0.8.5",
- "rand 0.9.2",
+ "rand 0.9.4",
  "rlp",
  "ruint-macro",
  "serde_core",
@@ -11210,7 +11210,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2c3c81b43dc2d8877c216a3fccf76677ee1ebccd429566d3e67447290d0c42b2"
 dependencies = [
  "bitcoin_hashes",
- "rand 0.9.2",
+ "rand 0.9.4",
  "secp256k1-sys 0.11.0",
 ]
 
@@ -12149,7 +12149,7 @@ dependencies = [
  "pin-project-lite",
  "postgres-protocol",
  "postgres-types",
- "rand 0.9.2",
+ "rand 0.9.4",
  "socket2 0.5.10",
  "tokio",
  "tokio-util",
@@ -12596,7 +12596,7 @@ dependencies = [
  "http 1.3.1",
  "httparse",
  "log",
- "rand 0.9.2",
+ "rand 0.9.4",
  "rustls 0.23.31",
  "rustls-pki-types",
  "sha1",
